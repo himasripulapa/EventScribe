@@ -1,0 +1,1 @@
+"""EventScribe backend application package."""
